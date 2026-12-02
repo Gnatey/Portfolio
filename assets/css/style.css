@@ -930,7 +930,7 @@ section[id] {
 .others__grid {
   margin-top: 28px;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 .mini {
@@ -1450,7 +1450,8 @@ section[id] {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1040px) {
-  .services {
+  .services,
+  .others__grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .news__grid {
